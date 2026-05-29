@@ -1,0 +1,16 @@
+extern const GeoLayout c1_bars_geo[];
+extern u8 c1_bars_ci4_sophie_metal2_ci4[];
+extern u8 c1_bars_ci4_sophie_metal2_pal_rgba16[];
+extern u8 c1_bars_rgba32_sophie_grate_ia8[];
+extern Vtx c1_bars_TimedBars_mesh_layer_1_vtx_cull[8];
+extern Vtx c1_bars_TimedBars_mesh_layer_1_vtx_0[48];
+extern Gfx c1_bars_TimedBars_mesh_layer_1_tri_0[];
+extern Vtx c1_bars_TimedBars_mesh_layer_5_vtx_cull[8];
+extern Vtx c1_bars_TimedBars_mesh_layer_5_vtx_0[4];
+extern Gfx c1_bars_TimedBars_mesh_layer_5_tri_0[];
+extern Gfx mat_c1_bars_metal[];
+extern Gfx mat_revert_c1_bars_metal[];
+extern Gfx mat_c1_bars_bars[];
+extern Gfx mat_revert_c1_bars_bars[];
+extern Gfx c1_bars_TimedBars_mesh_layer_1[];
+extern Gfx c1_bars_TimedBars_mesh_layer_5[];

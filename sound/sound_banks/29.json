@@ -1,0 +1,89 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "instruments",
+
+  "envelopes": {
+    "env_sustain": [
+      [2, 32700],
+      [1, 32700],
+      [32700, 29430],
+      "hang"
+    ],
+
+    "env_short_decay": [
+      [6, 32700],
+      [298, 0],
+      [1, 0],
+      "hang"
+    ],
+
+    "env_medium_decay": [
+      [2, 32700],
+      [205, 0],
+      [1, 0],
+      "hang"
+    ],
+
+    "env_piano_decay": [
+      [3, 32700],
+      [298, 0],
+      [1, 0],
+      "hang"
+    ]
+  },
+
+  "instruments": {
+
+    "1B_organ_2": {
+      "release_rate": 15,
+      "envelope": "env_sustain",
+      "sound": "1B_organ_2"
+    },
+
+    "1A_slap_bass": {
+      "release_rate": 15,
+      "envelope": "env_sustain",
+      "sound": "1A_slap_bass"
+    },
+
+    "06_kick_drum_1": {
+      "release_rate": 208,
+      "envelope": "env_sustain",
+      "sound": "06_kick_drum_1"
+    },
+
+    "goodSnare": {
+      "release_rate": 10,
+      "envelope": "env_piano_decay",
+      "sound": "goodSnare"
+    },
+
+    "betterHat": {
+      "release_rate": 18,
+      "envelope": "env_sustain",
+      "sound": "betterHat"
+    },
+
+    "Guitar": {
+      "release_rate": 240,
+      "envelope": "env_short_decay",
+      "sound": "Guitar"
+    },
+
+    "StringLeft": {
+      "release_rate": 120,
+      "envelope": "env_sustain",
+      "sound": "2E_accordion"
+    }
+  },
+
+  "instrument_list": [
+    "1B_organ_2",
+    "1A_slap_bass",
+    "06_kick_drum_1",
+    "goodSnare",
+    "betterHat",
+    "Guitar",
+    "StringLeft"
+  ]
+}

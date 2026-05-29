@@ -1,0 +1,10 @@
+extern const GeoLayout bowser1_toxicDamage_geo[];
+extern u8 bowser1_toxicDamage_jabu_jabu2_ci8[];
+extern u8 bowser1_toxicDamage_jabu_jabu2_pal_rgba16[];
+extern Vtx bowser1_toxicDamage_ToxicDecal_mesh_layer_6_vtx_cull[8];
+extern Vtx bowser1_toxicDamage_ToxicDecal_mesh_layer_6_vtx_0[165];
+extern Gfx bowser1_toxicDamage_ToxicDecal_mesh_layer_6_tri_0[];
+extern Gfx mat_bowser1_toxicDamage_ToxicReal[];
+extern Gfx mat_revert_bowser1_toxicDamage_ToxicReal[];
+extern Gfx bowser1_toxicDamage_ToxicDecal_mesh_layer_6[];
+extern Gfx bowser1_toxicDamage_final_revert_mesh_layer_6[];

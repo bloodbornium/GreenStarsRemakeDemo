@@ -1,0 +1,18 @@
+extern const GeoLayout starSelectBackground_geo[];
+extern u8 starSelectBackground_big_skybox_rgba16[];
+extern u8 starSelectBackground_noise_i8[];
+extern Vtx starSelectBackground_SkyboxNight_mesh_layer_0_vtx_0[124];
+extern Gfx starSelectBackground_SkyboxNight_mesh_layer_0_tri_0[];
+extern Vtx starSelectBackground_SkyboxNight_mesh_layer_1_vtx_0[25];
+extern Gfx starSelectBackground_SkyboxNight_mesh_layer_1_tri_0[];
+extern Vtx starSelectBackground_SkyboxNight_mesh_layer_5_vtx_0[4];
+extern Gfx starSelectBackground_SkyboxNight_mesh_layer_5_tri_0[];
+extern Gfx mat_starSelectBackground_nightSky_layer0[];
+extern Gfx mat_revert_starSelectBackground_nightSky_layer0[];
+extern Gfx mat_starSelectBackground_earth_layer1[];
+extern Gfx mat_revert_starSelectBackground_earth_layer1[];
+extern Gfx mat_starSelectBackground_fadein[];
+extern Gfx mat_revert_starSelectBackground_fadein[];
+extern Gfx starSelectBackground_SkyboxNight_mesh_layer_0_with_revert[];
+extern Gfx starSelectBackground_SkyboxNight_mesh_layer_1_with_revert[];
+extern Gfx starSelectBackground_SkyboxNight_mesh_layer_5_with_revert[];

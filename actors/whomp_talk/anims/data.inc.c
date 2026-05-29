@@ -1,0 +1,1 @@
+#include "whomp_talk_anims.inc.c"

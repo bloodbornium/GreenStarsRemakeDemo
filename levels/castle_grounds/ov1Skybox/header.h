@@ -1,0 +1,12 @@
+extern u8 ov1Skybox_big_skybox_rgba16[];
+extern u8 ov1Skybox_C15_RR_27_i8[];
+extern Vtx ov1Skybox_Skybox_mesh_vtx_cull[8];
+extern Vtx ov1Skybox_Skybox_mesh_vtx_0[1787];
+extern Gfx ov1Skybox_Skybox_mesh_tri_0[];
+extern Vtx ov1Skybox_Skybox_mesh_vtx_1[359];
+extern Gfx ov1Skybox_Skybox_mesh_tri_1[];
+extern Gfx mat_ov1Skybox_SkyTexture_layer0[];
+extern Gfx mat_revert_ov1Skybox_SkyTexture_layer0[];
+extern Gfx mat_ov1Skybox_zMoon_layer0[];
+extern Gfx mat_revert_ov1Skybox_zMoon_layer0[];
+extern Gfx ov1Skybox_Skybox_mesh[];

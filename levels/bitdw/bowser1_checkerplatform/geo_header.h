@@ -1,0 +1,12 @@
+extern const GeoLayout bowser1_checkerplatform_geo[];
+extern u8 bowser1_checkerplatform_April_s_Fields_1D8DCACE_4_1_all_i8[];
+extern u8 bowser1_checkerplatform_SUPER_MARIO_64_LAND_6F296E08_0_2_all_i8[];
+extern Vtx bowser1_checkerplatform_CheckerPlatform_mesh_layer_1_vtx_0[4];
+extern Gfx bowser1_checkerplatform_CheckerPlatform_mesh_layer_1_tri_0[];
+extern Vtx bowser1_checkerplatform_CheckerPlatform_mesh_layer_1_vtx_1[20];
+extern Gfx bowser1_checkerplatform_CheckerPlatform_mesh_layer_1_tri_1[];
+extern Gfx mat_bowser1_checkerplatform_Platform2[];
+extern Gfx mat_revert_bowser1_checkerplatform_Platform2[];
+extern Gfx mat_bowser1_checkerplatform_Platform3[];
+extern Gfx mat_revert_bowser1_checkerplatform_Platform3[];
+extern Gfx bowser1_checkerplatform_CheckerPlatform_mesh_layer_1_with_revert[];

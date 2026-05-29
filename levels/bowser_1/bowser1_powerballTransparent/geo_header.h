@@ -1,0 +1,9 @@
+extern const GeoLayout bowser1_powerballTransparent_geo[];
+extern u8 bowser1_powerballTransparent__167_i8[];
+extern Vtx bowser1_powerballTransparent_PowerBall_mesh_layer_5_vtx_cull[8];
+extern Vtx bowser1_powerballTransparent_PowerBall_mesh_layer_5_vtx_0[12];
+extern Gfx bowser1_powerballTransparent_PowerBall_mesh_layer_5_tri_0[];
+extern Gfx mat_bowser1_powerballTransparent_ball[];
+extern Gfx mat_revert_bowser1_powerballTransparent_ball[];
+extern Gfx bowser1_powerballTransparent_PowerBall_mesh_layer_5[];
+extern Gfx bowser1_powerballTransparent_final_revert_mesh_layer_5[];

@@ -1,0 +1,11 @@
+extern u8 Skybox_WaterBright_i8[];
+extern u8 Skybox_noise_i8[];
+extern Vtx Skybox_WingCapSkybox_mesh_vtx_0[192];
+extern Gfx Skybox_WingCapSkybox_mesh_tri_0[];
+extern Vtx Skybox_WingCapSkybox_mesh_vtx_1[63];
+extern Gfx Skybox_WingCapSkybox_mesh_tri_1[];
+extern Gfx mat_Skybox_Sky_layer0[];
+extern Gfx mat_revert_Skybox_Sky_layer0[];
+extern Gfx mat_Skybox_Dark_layer0[];
+extern Gfx mat_revert_Skybox_Dark_layer0[];
+extern Gfx Skybox_WingCapSkybox_mesh[];

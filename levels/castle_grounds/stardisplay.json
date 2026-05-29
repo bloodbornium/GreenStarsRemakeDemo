@@ -1,0 +1,31 @@
+{
+	"$schema": "https://parallel-launcher.ca/layout/advanced-01/schema.json",
+	"format": {
+		"save_type": [Optional] (string),
+		"num_slots": 4,
+		"slots_start": 0,
+		"slot_size": (number),
+		"active_bit": (number),
+		"checksum_offset": (number OR null)
+	},
+	"groups": [
+		{
+			"name": (string),
+			"side": (string),
+			"courses": [
+				{
+					"name": [Optional] (string),
+					"data": [
+						{
+							"offset": (number),
+							"mask": (number)
+						},
+						...
+					]
+				},
+				...
+			]
+		},
+		...
+	]
+}

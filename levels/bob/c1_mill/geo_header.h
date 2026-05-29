@@ -1,0 +1,15 @@
+extern const GeoLayout c1_mill_geo[];
+extern u8 c1_mill_PEACHS_FURY___64_31C17D7B_4_1_all_ia8[];
+extern u8 c1_mill_YOSHIS_ISLAND_64_7B5987E7_4_1_all_ia8[];
+extern Vtx c1_mill_WING_mesh_layer_1_vtx_cull[8];
+extern Vtx c1_mill_WING_mesh_layer_1_vtx_0[309];
+extern Gfx c1_mill_WING_mesh_layer_1_tri_0[];
+extern Vtx c1_mill_WING_mesh_layer_4_vtx_cull[8];
+extern Vtx c1_mill_WING_mesh_layer_4_vtx_0[16];
+extern Gfx c1_mill_WING_mesh_layer_4_tri_0[];
+extern Gfx mat_c1_mill_wood[];
+extern Gfx mat_revert_c1_mill_wood[];
+extern Gfx mat_c1_mill_wing[];
+extern Gfx mat_revert_c1_mill_wing[];
+extern Gfx c1_mill_WING_mesh_layer_1[];
+extern Gfx c1_mill_WING_mesh_layer_4[];

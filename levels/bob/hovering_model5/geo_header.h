@@ -1,0 +1,14 @@
+extern const GeoLayout hovering_model5_geo[];
+extern u8 hovering_model5_YOSHIS_ISLAND_64_D43B4C46_4_1_all_ia8[];
+extern u8 hovering_model5_bosblad_ci8[];
+extern u8 hovering_model5_bosblad_pal_rgba16[];
+extern Vtx hovering_model5_main_mesh_layer_1_vtx_0[59];
+extern Gfx hovering_model5_main_mesh_layer_1_tri_0[];
+extern Vtx hovering_model5_wings_mesh_layer_4_vtx_0[16];
+extern Gfx hovering_model5_wings_mesh_layer_4_tri_0[];
+extern Gfx mat_hovering_model5_f3dlite_material[];
+extern Gfx mat_revert_hovering_model5_f3dlite_material[];
+extern Gfx mat_hovering_model5_f3dlite_material_001[];
+extern Gfx mat_revert_hovering_model5_f3dlite_material_001[];
+extern Gfx hovering_model5_main_mesh_layer_1[];
+extern Gfx hovering_model5_wings_mesh_layer_4[];

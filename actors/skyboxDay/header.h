@@ -1,0 +1,11 @@
+extern u8 skyboxDay_WaterBright_i8[];
+extern Vtx skyboxDay_LevelSkybox_mesh_vtx_cull[8];
+extern Vtx skyboxDay_LevelSkybox_mesh_vtx_0[62];
+extern Gfx skyboxDay_LevelSkybox_mesh_tri_0[];
+extern Vtx skyboxDay_LevelSkybox_mesh_vtx_1[12];
+extern Gfx skyboxDay_LevelSkybox_mesh_tri_1[];
+extern Gfx mat_skyboxDay_Sky_layer1[];
+extern Gfx mat_revert_skyboxDay_Sky_layer1[];
+extern Gfx mat_skyboxDay_Dark_layer1[];
+extern Gfx mat_revert_skyboxDay_Dark_layer1[];
+extern Gfx skyboxDay_LevelSkybox_mesh[];

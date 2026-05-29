@@ -1,0 +1,82 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "instruments",
+
+  "envelopes": {
+    "env_sustain": [
+      [2, 32700],
+      [1, 32700],
+      [32700, 29430],
+      "hang"
+    ],
+
+    "env_short_decay": [
+      [6, 32700],
+      [298, 0],
+      [1, 0],
+      "hang"
+    ],
+
+    "env_medium_decay": [
+      [2, 32700],
+      [205, 0],
+      [1, 0],
+      "hang"
+    ],
+
+    "env_piano_decay": [
+      [3, 32700],
+      [298, 0],
+      [1, 0],
+      "hang"
+    ]
+  },
+
+  "instruments": {
+
+    "koopaRoadPercussion": {
+      "release_rate": 15,
+      "envelope": "env_sustain",
+      "sound": "koopaRoadPercussion"
+    },
+
+    "1A_slap_bass": {
+      "release_rate": 15,
+      "envelope": "env_sustain",
+      "sound": "1A_slap_bass"
+    },
+
+    "Guitar": {
+      "release_rate": 208,
+      "envelope": "env_sustain",
+      "sound": "Guitar"
+    },
+
+    "26_crystal_rhodes": {
+      "release_rate": 18,
+      "envelope": "env_sustain",
+      "sound": "26_crystal_rhodes"
+    },
+
+    "37_square_synth": {
+      "release_rate": 240,
+      "envelope": "env_short_decay",
+      "sound": "37_square_synth"
+    },
+
+    "22_boys_choir": {
+      "release_rate": 120,
+      "envelope": "env_sustain",
+      "sound": "22_boys_choir"
+    }
+  },
+
+  "instrument_list": [
+    "koopaRoadPercussion",
+    "1A_slap_bass",
+    "Guitar",
+    "26_crystal_rhodes",
+    "37_square_synth",
+    "22_boys_choir"
+  ]
+}

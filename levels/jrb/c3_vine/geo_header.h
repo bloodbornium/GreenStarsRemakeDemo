@@ -1,0 +1,10 @@
+extern const GeoLayout c3_vine_geo[];
+extern u8 c3_vine__74_740000_coral_png_pic_vintiquewise_tree_stump_style_flower_ci4[];
+extern u8 c3_vine__74_740000_coral_png_pic_vintiquewise_tree_stump_style_flower_pal_rgba16[];
+extern Vtx c3_vine_SwingingVine_mesh_layer_4_vtx_cull[8];
+extern Vtx c3_vine_SwingingVine_mesh_layer_4_vtx_0[8];
+extern Gfx c3_vine_SwingingVine_mesh_layer_4_tri_0[];
+extern Gfx mat_c3_vine_vine[];
+extern Gfx mat_revert_c3_vine_vine[];
+extern Gfx c3_vine_SwingingVine_mesh_layer_4[];
+extern Gfx c3_vine_final_revert_mesh_layer_4[];

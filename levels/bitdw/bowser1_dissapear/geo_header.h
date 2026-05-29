@@ -1,0 +1,13 @@
+extern const GeoLayout bowser1_dissapear_geo[];
+extern u8 bowser1_dissapear_April_s_Fields_E9B2FB51_4_1_all_i4[];
+extern u8 bowser1_dissapear_bricks2_i4[];
+extern u8 bowser1_dissapear_April_s_Fields_F100A2F4_4_1_all_i8[];
+extern Vtx bowser1_dissapear_Disappearer_mesh_layer_1_vtx_0[20];
+extern Gfx bowser1_dissapear_Disappearer_mesh_layer_1_tri_0[];
+extern Vtx bowser1_dissapear_Disappearer_mesh_layer_1_vtx_1[4];
+extern Gfx bowser1_dissapear_Disappearer_mesh_layer_1_tri_1[];
+extern Gfx mat_bowser1_dissapear_Bricks_layer1[];
+extern Gfx mat_revert_bowser1_dissapear_Bricks_layer1[];
+extern Gfx mat_bowser1_dissapear_Floor[];
+extern Gfx mat_revert_bowser1_dissapear_Floor[];
+extern Gfx bowser1_dissapear_Disappearer_mesh_layer_1_with_revert[];

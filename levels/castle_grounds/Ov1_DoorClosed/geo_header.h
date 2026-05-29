@@ -1,0 +1,10 @@
+extern const GeoLayout Ov1_DoorClosed_geo[];
+extern u8 Ov1_DoorClosed_rgba16_sophie_wooden_door_ci8[];
+extern u8 Ov1_DoorClosed_rgba16_sophie_wooden_door_pal_rgba16[];
+extern Vtx Ov1_DoorClosed_DoorOpen_mesh_layer_1_vtx_cull[8];
+extern Vtx Ov1_DoorClosed_DoorOpen_mesh_layer_1_vtx_0[40];
+extern Gfx Ov1_DoorClosed_DoorOpen_mesh_layer_1_tri_0[];
+extern Gfx mat_Ov1_DoorClosed_door[];
+extern Gfx mat_revert_Ov1_DoorClosed_door[];
+extern Gfx Ov1_DoorClosed_DoorOpen_mesh_layer_1[];
+extern Gfx Ov1_DoorClosed_final_revert_mesh_layer_1[];

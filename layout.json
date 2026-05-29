@@ -1,0 +1,64 @@
+
+{
+  "$schema": "https://parallel-launcher.ca/layout/advanced-01/schema.json",
+
+  "format": {
+    "save_type": "EEPROM",
+    "num_slots": 4,
+    "slots_start": 0,
+    "slot_size": 108,
+    "active_bit": 95,
+    "checksum_offset": 52
+  },
+
+  "groups": [
+    {
+      "name": "Courses",
+      "side": "top",
+
+      "courses": [
+        {
+          "name": "Bob-omb Plains",
+          "data": [
+            { "offset": 12, "mask": 127 }
+          ]
+        },
+
+        {
+          "name": "Whomp's Forest",
+          "data": [
+            { "offset": 13, "mask": 127 }
+          ]
+        },
+
+        {
+          "name": "Calignous Cove",
+          "data": [
+            { "offset": 14, "mask": 127 }
+          ]
+        },
+
+        {
+          "name": "The Wing Cap Palace",
+          "data": [
+            { "offset": 32, "mask": 3 }
+          ]
+        },
+
+        {
+          "name": "Bowser's Fearfull Fortress",
+          "data": [
+            { "offset": 27, "mask": 7 }
+          ]
+        },
+
+        {
+          "name": "Overworld",
+          "data": [
+            { "offset": 8, "mask": 1 }
+          ]
+        }
+      ]
+    }
+  ]
+}

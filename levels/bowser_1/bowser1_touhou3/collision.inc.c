@@ -1,0 +1,19 @@
+const Collision bowser1_touhou3_collision[] = {
+	COL_INIT(),
+	COL_VERTEX_INIT(8),
+	COL_VERTEX(-280, 0, 3817),
+	COL_VERTEX(280, 0, 3817),
+	COL_VERTEX(280, 0, -3867),
+	COL_VERTEX(-280, 0, -3867),
+	COL_VERTEX(3842, 0, 255),
+	COL_VERTEX(3842, 0, -305),
+	COL_VERTEX(-3842, 0, -305),
+	COL_VERTEX(-3842, 0, 255),
+	COL_TRI_INIT(SURFACE_BURNING, 4),
+	COL_TRI(0, 1, 2),
+	COL_TRI(0, 2, 3),
+	COL_TRI(4, 5, 6),
+	COL_TRI(4, 6, 7),
+	COL_TRI_STOP(),
+	COL_END()
+};

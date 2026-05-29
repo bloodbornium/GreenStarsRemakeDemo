@@ -1,0 +1,2 @@
+extern void scroll_starSelectBackground_SkyboxNight_mesh_layer_1_vtx_0();
+extern void scroll_menu_level_geo_starSelectBackground();

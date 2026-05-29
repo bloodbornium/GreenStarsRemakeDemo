@@ -1,0 +1,153 @@
+#include <ultra64.h>
+#include "sm64.h"
+#include "behavior_data.h"
+#include "model_ids.h"
+#include "seq_ids.h"
+#include "dialog_ids.h"
+#include "segment_symbols.h"
+#include "level_commands.h"
+
+#include "game/level_update.h"
+
+#include "levels/scripts.h"
+
+#include "actors/common1.h"
+#include "make_const_nonconst.h"
+#include "levels/bob/header.h"
+
+/* Fast64 begin persistent block [scripts] */
+/* Fast64 end persistent block [scripts] */
+
+const LevelScript level_bob_entry[] = {
+	INIT_LEVEL(),
+	LOAD_YAY0(0x07, _bob_segment_7SegmentRomStart, _bob_segment_7SegmentRomEnd), 
+	LOAD_YAY0_TEXTURE(0x09, _generic_yay0SegmentRomStart, _generic_yay0SegmentRomEnd), 
+	LOAD_YAY0(0x0A, _water_skybox_yay0SegmentRomStart, _water_skybox_yay0SegmentRomEnd), 
+	LOAD_YAY0(0x05, _group3_yay0SegmentRomStart, _group3_yay0SegmentRomEnd), 
+	LOAD_RAW(0x0C, _group3_geoSegmentRomStart, _group3_geoSegmentRomEnd), 
+	LOAD_YAY0(0x06, _group14_yay0SegmentRomStart, _group14_yay0SegmentRomEnd), 
+	LOAD_RAW(0x0D, _group14_geoSegmentRomStart, _group14_geoSegmentRomEnd), 
+	LOAD_YAY0(0x08, _common0_yay0SegmentRomStart, _common0_yay0SegmentRomEnd), 
+	LOAD_RAW(0x0F, _common0_geoSegmentRomStart, _common0_geoSegmentRomEnd), 
+	LOAD_YAY0(0x07, _bob_segment_7SegmentRomStart, _bob_segment_7SegmentRomEnd), 
+	LOAD_YAY0(0x0A, _water_skybox_yay0SegmentRomStart, _water_skybox_yay0SegmentRomEnd), 
+	ALLOC_LEVEL_POOL(),
+	MARIO(MODEL_MARIO, 0x00000001, bhvMario), 
+	JUMP_LINK(script_func_global_1), 
+	JUMP_LINK(script_func_global_c1), 
+	JUMP_LINK(script_func_global_15), 
+	LOAD_MODEL_FROM_GEO(MODEL_BOB_BUBBLY_TREE, bubbly_tree_geo), 
+	LOAD_MODEL_FROM_GEO(MODEL_BOB_CHAIN_CHOMP_GATE, bob_geo_000440), 
+	LOAD_MODEL_FROM_GEO(MODEL_BOB_SEESAW_PLATFORM, bob_geo_000458), 
+	LOAD_MODEL_FROM_GEO(MODEL_BOB_BARS_GRILLS, bob_geo_000470), 
+	/* Fast64 begin persistent block [level commands] */
+	/* Fast64 end persistent block [level commands] */
+
+	AREA(1, bob_area_1),
+		WARP_NODE(0x0A, LEVEL_BOB, 0x01, 0x0A, WARP_NO_CHECKPOINT),
+		WARP_NODE(0xF0, LEVEL_CASTLE_GROUNDS, 0x01, 0x41, WARP_NO_CHECKPOINT),
+		WARP_NODE(0xF1, LEVEL_CASTLE_GROUNDS, 0x01, 0x81, WARP_NO_CHECKPOINT),
+		INSTANT_WARP(0x0, 0x02, 7000, 0, 4500),
+		WARP_NODE(0xFB, LEVEL_CASTLE_GROUNDS, 0x01, 0xC1, WARP_NO_CHECKPOINT),
+		OBJECT(MODEL_C1_BARS, 326, 0, 1674, 0, 0, 0, 0x00000000, bhvC1Bars),
+		OBJECT(MODEL_BLUE_COIN, -7996, 642, 3766, 0, 0, 0, 0x00000000, bhvHiddenBlueCoin),
+		OBJECT(MODEL_BLUE_COIN, -7969, 601, 3284, 0, 0, 0, 0x00000000, bhvHiddenBlueCoin),
+		OBJECT(MODEL_BLUE_COIN, -7969, 601, 2543, 0, 0, 0, 0x00000000, bhvHiddenBlueCoin),
+		OBJECT(MODEL_BLUE_COIN, -7654, 962, 1459, 0, 0, 0, 0x00000000, bhvHiddenBlueCoin),
+		OBJECT(MODEL_BLUE_COIN, -7341, 962, 839, 0, 0, 0, 0x00000000, bhvHiddenBlueCoin),
+		OBJECT(MODEL_BLACK_BOBOMB, 1339, 1, 1417, 0, 0, 0, 0x00000000, bhvBobomb),
+		OBJECT(MODEL_BLACK_BOBOMB, 7217, 1548, 3086, 0, 0, 0, 0x00000000, bhvBobomb),
+		OBJECT(MODEL_BLACK_BOBOMB, 3450, 3, 3142, 0, 0, 0, 0x00000000, bhvBobomb),
+		OBJECT(MODEL_BLACK_BOBOMB, -1438, 1858, -3396, 0, 0, 0, 0x00000000, bhvBobomb),
+		OBJECT(MODEL_BLACK_BOBOMB, -4578, 555, -2547, 0, 0, 0, 0x00000000, bhvBobomb),
+		OBJECT(MODEL_BLACK_BOBOMB, -6806, 492, 452, 0, 0, 0, 0x00000000, bhvBobomb),
+		OBJECT(MODEL_BLACK_BOBOMB, 7188, 193, -3379, 0, 0, 0, 0x00000000, bhvBobomb),
+		OBJECT(MODEL_BLUE_COIN_SWITCH, -8000, 485, 4257, 0, 0, 0, 0x00000000, bhvBlueCoinSwitch),
+		OBJECT(MODEL_BOBOMB_BUDDY, 2978, 9, 5096, 0, 157, 0, 0x00000000, bhvChallengeBuddy),
+		OBJECT(MODEL_NONE, -888, 98, 4490, 0, 30, 0, (0 << 24), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -408, 2319, -4258, 0, 82, 0, (0 << 24), bhvCoinFormation),
+		OBJECT(MODEL_NONE, 8364, 1018, 1890, 0, 82, 0, (2 << 24) | (2 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -587, 1968, 2663, 0, 82, 0, (2 << 24) | (2 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, 1615, 961, 3394, 0, 82, 0, (2 << 24) | (1 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -6482, 1002, -5021, 0, 83, 0, (2 << 24) | (0 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -4800, 1400, -4900, 0, 83, 0, (2 << 24) | (0 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -3101, 1861, -4856, 0, 83, 0, (2 << 24) | (2 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -4972, 2856, 2338, 0, 82, 0, (2 << 24) | (2 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -6287, 2858, 3463, 0, 82, 0, (2 << 24) | (2 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -3091, 485, -1239, 0, -1, 0, (2 << 24) | (0 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -4910, 487, 371, 0, -48, 0, (2 << 24) | (0 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -5603, 484, -3410, 0, -104, 0, (2 << 24) | (0 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, 2141, 1320, -3883, 0, -104, 0, (2 << 24) | (1 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, 548, 1928, -2656, 0, -104, 0, (2 << 24) | (0 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -2459, 3051, 1989, 0, -104, 0, (2 << 24) | (1 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -8580, 1156, -3030, 0, -104, 0, (2 << 24) | (2 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -1798, 0, -1146, 0, -5, 0, (0 << 24), bhvCoinFormation),
+		OBJECT(MODEL_NONE, 3801, 0, 31, 0, 0, 0, 0x00000000, bhvGoombaTripletSpawner),
+		OBJECT(MODEL_NONE, -5856, 484, -2815, 0, 0, 0, 0x00000000, bhvGoombaTripletSpawner),
+		OBJECT(MODEL_NONE, -6210, 488, 1077, 0, 0, 0, 0x00000000, bhvGoombaTripletSpawner),
+		OBJECT(MODEL_NONE, -2639, 1870, -3933, 0, 0, 0, 0x00000000, bhvGoombaTripletSpawner),
+		OBJECT(MODEL_NONE, 7118, 1554, 4510, 0, 0, 0, 0x00000000, bhvGoombaTripletSpawner),
+		OBJECT(MODEL_C1_HOVERING, 2783, 2320, -3669, 0, 0, 0, 0x00000000, bhvC1Hovering),
+		OBJECT(MODEL_C1_HOVERING, 4070, 2586, -3669, 0, 0, 0, 0x00000000, bhvC1Hovering),
+		OBJECT(MODEL_C1_HOVERING, 5277, 2880, -3057, 0, 0, 0, 0x00000000, bhvC1Hovering),
+		OBJECT(MODEL_C1_HOVERING, 6026, 2973, -2225, 0, 0, 0, 0x00000000, bhvC1Hovering),
+		OBJECT(MODEL_C1_HOVERING, 6026, 3132, -1099, 0, 0, 0, 0x00000000, bhvC1Hovering),
+		OBJECT(MODEL_C1_HOVERING, 6026, 3353, 62, 0, 0, 0, 0x00000000, bhvC1Hovering),
+		MARIO_POS(0x01, 0, 0, 80, 0),
+		OBJECT(MODEL_RED_COIN, 5065, 1408, 2395, 0, 0, 0, 0x00000000, bhvRedCoin),
+		OBJECT(MODEL_RED_COIN, 3934, 312, -2856, 0, 0, 0, 0x00000000, bhvRedCoin),
+		OBJECT(MODEL_RED_COIN, 5772, 313, -2937, 0, 0, 0, 0x00000000, bhvRedCoin),
+		OBJECT(MODEL_RED_COIN, 7395, 329, -2071, 0, 0, 0, 0x00000000, bhvRedCoin),
+		OBJECT(MODEL_RED_COIN, 7857, 322, -1206, 0, 0, 0, 0x00000000, bhvRedCoin),
+		OBJECT(MODEL_RED_COIN, 6851, 1573, 1816, 0, 0, 0, 0x00000000, bhvRedCoin),
+		OBJECT(MODEL_RED_COIN, 5232, 2550, 4776, 0, 0, 0, 0x00000000, bhvRedCoin),
+		OBJECT(MODEL_RED_COIN, 8971, 1388, 1011, 0, 0, 0, 0x00000000, bhvRedCoin),
+		OBJECT(MODEL_NONE, 4123, 673, 1056, 0, 0, 0, (3 << 24) | (8 << 16), bhvHiddenRedCoinStar),
+		OBJECT(MODEL_NONE, 2339, 286, -1260, 0, 0, 0, 0x00000000, bhvRing),
+		OBJECT(MODEL_NONE, 7659, 1848, 3874, 0, 0, 0, 0x00000000, bhvRing),
+		OBJECT(MODEL_RING, 6000, 2349, 4445, 0, 0, 0, 0x00000000, bhvRing),
+		OBJECT(MODEL_NONE, 7595, 1272, 1070, 0, 0, 0, 0x00000000, bhvRing),
+		OBJECT(MODEL_NONE, 2504, 773, 2856, 0, 0, 0, 0x00000000, bhvRing),
+		OBJECT(MODEL_PURPLE_SWITCH, 4147, 2, 3192, 0, 0, 0, (110 << 16), bhvRingSwitch),
+		OBJECT(MODEL_STAR, -1504, 4978, 367, 0, 0, 0, (1 << 24), bhvStar),
+		OBJECT(MODEL_STAR, -161, 324, 1639, 0, 0, 0, (2 << 24), bhvStar),
+		OBJECT(MODEL_STAR, 6026, 3826, 62, 0, 0, 0, (5 << 24), bhvStar),
+		OBJECT(MODEL_NONE, 515, 148, -360, 0, 84, 0, (0x0A << 16), bhvSpinAirborneWarp),
+		OBJECT(MODEL_C1_MILL, -1504, 4576, 87, 0, 0, 0, 0x00000000, bhvC1Mill),
+		OBJECT(MODEL_NONE, -5118, 328, 4173, 0, 157, 0, 0x00000000, bhvChallengeLocation),
+		TERRAIN(bob_area_1_collision),
+		MACRO_OBJECTS(bob_area_1_macro_objs),
+		SET_BACKGROUND_MUSIC(0x00, SEQ_COURSE1),
+		TERRAIN_TYPE(TERRAIN_GRASS),
+		/* Fast64 begin persistent block [area commands] */
+		/* Fast64 end persistent block [area commands] */
+	END_AREA(),
+	AREA(2, bob_area_2),
+		WARP_NODE(0x01, LEVEL_BOB, 0x01, 0x12, WARP_NO_CHECKPOINT),
+		WARP_NODE(0xFB, LEVEL_CASTLE_GROUNDS, 0x01, 0xC1, WARP_NO_CHECKPOINT),
+		WARP_NODE(0xF0, LEVEL_CASTLE_GROUNDS, 0x01, 0x41, WARP_NO_CHECKPOINT),
+		WARP_NODE(0x0A, LEVEL_BOB, 0x01, 0x0A, WARP_NO_CHECKPOINT),
+		WARP_NODE(0xF1, LEVEL_CASTLE_GROUNDS, 0x01, 0x81, WARP_NO_CHECKPOINT),
+		INSTANT_WARP(0x0, 0x01, -7000, 0, -4500),
+		OBJECT(MODEL_NONE, -1219, 1122, -129, 0, -145, 0, (20 << 24) | (0x0A << 16) | (30 << 8), bhvAirborneWarp),
+		OBJECT(MODEL_NONE, -4043, 2110, -359, 0, 35, 0, (1 << 16), bhvCoinFormation),
+		OBJECT(MODEL_NONE, -5182, 3789, -1145, 0, 35, 0, 0x00000000, bhvCoinFormation),
+		OBJECT(MODEL_NONE, -2943, 4873, -1824, 0, 35, 0, 0x00000000, bhvCoinFormation),
+		OBJECT(MODEL_NONE, -2353, 5024, -2202, 0, 35, 0, 0x00000000, bhvCoinFormation),
+		OBJECT(MODEL_NONE, -1314, 900, -966, 0, 35, 0, (2 << 16), bhvCoinFormation),
+		OBJECT(MODEL_KING_BOBOMB, -4713, 5623, -5538, 0, 35, 0, 0x00000000, bhvKingBobomb),
+		TERRAIN(bob_area_2_collision),
+		MACRO_OBJECTS(bob_area_2_macro_objs),
+		SET_BACKGROUND_MUSIC(0x00, SEQ_COURSE1),
+		TERRAIN_TYPE(TERRAIN_GRASS),
+		/* Fast64 begin persistent block [area commands] */
+		/* Fast64 end persistent block [area commands] */
+	END_AREA(),
+	FREE_LEVEL_POOL(),
+	MARIO_POS(0x01, 0, 0, 80, 0),
+	CALL(0, lvl_init_or_update),
+	CALL_LOOP(1, lvl_init_or_update),
+	CLEAR_LEVEL(),
+	SLEEP_BEFORE_EXIT(1),
+	EXIT(),
+};

@@ -1,0 +1,12 @@
+extern u8 course2Skybox_noise_i8[];
+extern u8 course2Skybox_WaterBright_i8[];
+extern Vtx course2Skybox_Skybox_mesh_vtx_cull[8];
+extern Vtx course2Skybox_Skybox_mesh_vtx_0[4];
+extern Gfx course2Skybox_Skybox_mesh_tri_0[];
+extern Vtx course2Skybox_Skybox_mesh_vtx_1[62];
+extern Gfx course2Skybox_Skybox_mesh_tri_1[];
+extern Gfx mat_course2Skybox_Dark_layer0[];
+extern Gfx mat_revert_course2Skybox_Dark_layer0[];
+extern Gfx mat_course2Skybox_Sky_001_layer0[];
+extern Gfx mat_revert_course2Skybox_Sky_001_layer0[];
+extern Gfx course2Skybox_Skybox_mesh[];

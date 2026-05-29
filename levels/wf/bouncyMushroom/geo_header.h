@@ -1,0 +1,13 @@
+extern const GeoLayout bouncyMushroom_geo[];
+extern u8 bouncyMushroom_MarioParty_1EF43A64_2_0_ci_i8[];
+extern u8 bouncyMushroom_YOSHIS_ISLAND_64_FCB656BC_4_1_all_ia8[];
+extern Vtx bouncyMushroom_BouncyMushroom_mesh_layer_1_vtx_cull[8];
+extern Vtx bouncyMushroom_BouncyMushroom_mesh_layer_1_vtx_0[18];
+extern Gfx bouncyMushroom_BouncyMushroom_mesh_layer_1_tri_0[];
+extern Vtx bouncyMushroom_BouncyMushroom_mesh_layer_1_vtx_1[18];
+extern Gfx bouncyMushroom_BouncyMushroom_mesh_layer_1_tri_1[];
+extern Gfx mat_bouncyMushroom_Mushroom[];
+extern Gfx mat_revert_bouncyMushroom_Mushroom[];
+extern Gfx mat_bouncyMushroom_Mushroom_core[];
+extern Gfx mat_revert_bouncyMushroom_Mushroom_core[];
+extern Gfx bouncyMushroom_BouncyMushroom_mesh_layer_1[];

@@ -1,0 +1,3 @@
+enum RacingringyellowAnims {
+	RACINGRINGYELLOW_ANIM_KOOPABONESACTION,
+};

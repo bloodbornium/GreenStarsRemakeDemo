@@ -1,0 +1,12 @@
+extern const GeoLayout bowser1platform_geo[];
+extern u8 bowser1platform_April_s_Fields_F100A2F4_4_1_all_i8[];
+extern u8 bowser1platform_YOSHIS_ISLAND_64_D43B4C46_4_1_all_ia8[];
+extern Vtx bowser1platform_Bowser1Platform_001_mesh_layer_1_vtx_0[4];
+extern Gfx bowser1platform_Bowser1Platform_001_mesh_layer_1_tri_0[];
+extern Vtx bowser1platform_Bowser1Platform_001_mesh_layer_1_vtx_1[28];
+extern Gfx bowser1platform_Bowser1Platform_001_mesh_layer_1_tri_1[];
+extern Gfx mat_bowser1platform_Floor_001[];
+extern Gfx mat_revert_bowser1platform_Floor_001[];
+extern Gfx mat_bowser1platform_Platform1_001[];
+extern Gfx mat_revert_bowser1platform_Platform1_001[];
+extern Gfx bowser1platform_Bowser1Platform_001_mesh_layer_1_with_revert[];

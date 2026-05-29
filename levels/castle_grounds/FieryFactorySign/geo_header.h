@@ -1,0 +1,13 @@
+extern const GeoLayout FieryFactorySign_geo[];
+extern u8 FieryFactorySign_outoforder_rgba16[];
+extern u8 FieryFactorySign_YOSHIS_ISLAND_64_E5AB386D_4_1_all_ia8[];
+extern Vtx FieryFactorySign_OutOfOrder_mesh_layer_1_vtx_cull[8];
+extern Vtx FieryFactorySign_OutOfOrder_mesh_layer_1_vtx_0[64];
+extern Gfx FieryFactorySign_OutOfOrder_mesh_layer_1_tri_0[];
+extern Vtx FieryFactorySign_OutOfOrder_mesh_layer_1_vtx_1[32];
+extern Gfx FieryFactorySign_OutOfOrder_mesh_layer_1_tri_1[];
+extern Gfx mat_FieryFactorySign_outoforder[];
+extern Gfx mat_revert_FieryFactorySign_outoforder[];
+extern Gfx mat_FieryFactorySign_woody[];
+extern Gfx mat_revert_FieryFactorySign_woody[];
+extern Gfx FieryFactorySign_OutOfOrder_mesh_layer_1[];

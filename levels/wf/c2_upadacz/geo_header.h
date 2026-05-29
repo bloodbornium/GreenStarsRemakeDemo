@@ -1,0 +1,14 @@
+extern const GeoLayout c2_upadacz_geo[];
+extern u8 c2_upadacz_TreePalmWood_scaled_i8[];
+extern u8 c2_upadacz_YOSHIS_ISLAND_64_379C2F9D_2_0_5AD93427_ciByRGBA_i4[];
+extern u8 c2_upadacz_YOSHIS_ISLAND_64_31BE44EF_4_1_all_i4[];
+extern Vtx c2_upadacz_Upadacz_mesh_layer_1_vtx_cull[8];
+extern Vtx c2_upadacz_Upadacz_mesh_layer_1_vtx_0[8];
+extern Gfx c2_upadacz_Upadacz_mesh_layer_1_tri_0[];
+extern Vtx c2_upadacz_Upadacz_mesh_layer_1_vtx_1[64];
+extern Gfx c2_upadacz_Upadacz_mesh_layer_1_tri_1[];
+extern Gfx mat_c2_upadacz_palmwood[];
+extern Gfx mat_revert_c2_upadacz_palmwood[];
+extern Gfx mat_c2_upadacz_CoreTree_layer1[];
+extern Gfx mat_revert_c2_upadacz_CoreTree_layer1[];
+extern Gfx c2_upadacz_Upadacz_mesh_layer_1[];

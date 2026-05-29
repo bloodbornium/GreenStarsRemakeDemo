@@ -1,0 +1,12 @@
+extern const GeoLayout switcherMain_geo[];
+extern u8 switcherMain_April_s_Fields_1D8DCACE_4_1_all_i8[];
+extern u8 switcherMain_April_s_Fields_F100A2F4_4_1_all_i8[];
+extern Vtx switcherMain_SwitchingPlatform_mesh_layer_1_vtx_0[8];
+extern Gfx switcherMain_SwitchingPlatform_mesh_layer_1_tri_0[];
+extern Vtx switcherMain_SwitchingPlatform_mesh_layer_1_vtx_1[32];
+extern Gfx switcherMain_SwitchingPlatform_mesh_layer_1_tri_1[];
+extern Gfx mat_switcherMain_Platform2[];
+extern Gfx mat_revert_switcherMain_Platform2[];
+extern Gfx mat_switcherMain_Floor[];
+extern Gfx mat_revert_switcherMain_Floor[];
+extern Gfx switcherMain_SwitchingPlatform_mesh_layer_1_with_revert[];

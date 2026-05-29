@@ -1,0 +1,17 @@
+extern u8 skybox_night_big_skybox_rgba16[];
+extern u8 skybox_night_noise_i8[];
+extern u8 skybox_night_moon_i4[];
+extern Vtx skybox_night_SkyboxNight_mesh_vtx_cull[8];
+extern Vtx skybox_night_SkyboxNight_mesh_vtx_0[236];
+extern Gfx skybox_night_SkyboxNight_mesh_tri_0[];
+extern Vtx skybox_night_SkyboxNight_mesh_vtx_1[32];
+extern Gfx skybox_night_SkyboxNight_mesh_tri_1[];
+extern Vtx skybox_night_SkyboxNight_mesh_vtx_2[56];
+extern Gfx skybox_night_SkyboxNight_mesh_tri_2[];
+extern Gfx mat_skybox_night_nightSky_layer1[];
+extern Gfx mat_revert_skybox_night_nightSky_layer1[];
+extern Gfx mat_skybox_night_earth_layer1[];
+extern Gfx mat_revert_skybox_night_earth_layer1[];
+extern Gfx mat_skybox_night_moon_layer1[];
+extern Gfx mat_revert_skybox_night_moon_layer1[];
+extern Gfx skybox_night_SkyboxNight_mesh[];

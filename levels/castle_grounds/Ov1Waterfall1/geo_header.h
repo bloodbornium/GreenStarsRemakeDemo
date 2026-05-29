@@ -1,0 +1,17 @@
+extern const GeoLayout Ov1Waterfall1_geo[];
+extern u8 Ov1Waterfall1_ci4_zeina_water_1_ci4[];
+extern u8 Ov1Waterfall1_ci4_zeina_water_1_pal_rgba16[];
+extern u8 Ov1Waterfall1_PEACHS_FURY___64_E8058FFF_4_0_all_i4[];
+extern u8 Ov1Waterfall1_PEACHS_FURY___64_8F3E5D72_4_0_all_i4[];
+extern Vtx Ov1Waterfall1_WaterFall_mesh_layer_5_vtx_cull[8];
+extern Vtx Ov1Waterfall1_WaterFall_mesh_layer_5_vtx_0[6];
+extern Gfx Ov1Waterfall1_WaterFall_mesh_layer_5_tri_0[];
+extern Vtx Ov1Waterfall1_WaterFall_mesh_layer_1_vtx_cull[8];
+extern Vtx Ov1Waterfall1_WaterFall_mesh_layer_1_vtx_0[8];
+extern Gfx Ov1Waterfall1_WaterFall_mesh_layer_1_tri_0[];
+extern Gfx mat_Ov1Waterfall1_waterflow[];
+extern Gfx mat_revert_Ov1Waterfall1_waterflow[];
+extern Gfx mat_Ov1Waterfall1_dirt_layer1[];
+extern Gfx mat_revert_Ov1Waterfall1_dirt_layer1[];
+extern Gfx Ov1Waterfall1_WaterFall_mesh_layer_5[];
+extern Gfx Ov1Waterfall1_WaterFall_mesh_layer_1[];

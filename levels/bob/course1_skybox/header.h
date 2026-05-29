@@ -1,0 +1,11 @@
+extern u8 course1_skybox_WaterBright_i8[];
+extern Vtx course1_skybox_Sphere_mesh_vtx_cull[8];
+extern Vtx course1_skybox_Sphere_mesh_vtx_0[62];
+extern Gfx course1_skybox_Sphere_mesh_tri_0[];
+extern Vtx course1_skybox_Sphere_mesh_vtx_1[12];
+extern Gfx course1_skybox_Sphere_mesh_tri_1[];
+extern Gfx mat_course1_skybox_Sky[];
+extern Gfx mat_revert_course1_skybox_Sky[];
+extern Gfx mat_course1_skybox_Dark_layer1[];
+extern Gfx mat_revert_course1_skybox_Dark_layer1[];
+extern Gfx course1_skybox_Sphere_mesh[];

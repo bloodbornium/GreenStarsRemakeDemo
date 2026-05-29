@@ -1,0 +1,82 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "instruments",
+
+  "envelopes": {
+    "env_sustain": [
+      [2, 32700],
+      [1, 32700],
+      [32700, 29430],
+      "hang"
+    ],
+
+    "env_short_decay": [
+      [6, 32700],
+      [298, 0],
+      [1, 0],
+      "hang"
+    ],
+
+    "env_medium_decay": [
+      [2, 32700],
+      [205, 0],
+      [1, 0],
+      "hang"
+    ],
+
+    "env_piano_decay": [
+      [3, 32700],
+      [298, 0],
+      [1, 0],
+      "hang"
+    ]
+  },
+
+  "instruments": {
+
+    "26_crystal_rhodes": {
+      "release_rate": 15,
+      "envelope": "env_sustain",
+      "sound": "26_crystal_rhodes"
+    },
+
+    "46_pizzicato_strings_1": {
+      "release_rate": 15,
+      "envelope": "env_sustain",
+      "sound": "46_pizzicato_strings_1"
+    },
+
+    "23_strings_1": {
+      "release_rate": 208,
+      "envelope": "env_sustain",
+      "sound": "48_steel_drum"
+    },
+
+    "16_french_horns": {
+      "release_rate": 18,
+      "envelope": "env_sustain",
+      "sound": "16_french_horns"
+    },
+
+    "StringLeft": {
+      "release_rate": 240,
+      "envelope": "env_short_decay",
+      "sound": "StringLeft"
+    },
+
+    "StringRight": {
+      "release_rate": 120,
+      "envelope": "env_sustain",
+      "sound": "StringRight"
+    }
+  },
+
+  "instrument_list": [
+    "26_crystal_rhodes",
+    "46_pizzicato_strings_1",
+    "23_strings_1",
+    "16_french_horns",
+    "StringLeft",
+    "StringRight"
+  ]
+}

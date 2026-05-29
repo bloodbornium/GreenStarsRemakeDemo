@@ -1,0 +1,118 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "instruments",
+
+  "envelopes": {
+    "env_sustain": [[2,32700],[1,32700],[32700,29430],"hang"],
+    "env_short_decay": [[6,32700],[298,0],[1,0],"hang"],
+    "env_medium_decay": [[2,32700],[205,0],[1,0],"hang"],
+    "env_piano_decay": [[3,32700],[298,0],[1,0],"hang"],
+    "env_slow_attack": [[11,32700],[1,32700],[32700,29430],"hang"]
+  },
+
+  "instruments": {
+
+    "43_harmonica": {
+      "release_rate": 19,
+      "envelope": "env_short_decay",
+      "sound": "48_steel_drum"
+    },
+
+    "1A_slap_bass": {
+      "release_rate": 208,
+      "envelope": "env_sustain",
+      "sound": "1A_slap_bass"
+    },
+
+    "sawtooth_synth_lead": {
+      "release_rate": 208,
+      "envelope": "env_sustain",
+      "sound": "36_sawtooth_synth"
+    },
+
+    "49_vibraphone": {
+      "release_rate": 10,
+      "envelope": "env_short_decay",
+      "sound": "49_vibraphone"
+    },
+    "51_vibraphone": {
+      "release_rate": 10,
+      "envelope": "env_short_decay",
+      "sound": "51_vibraphone"
+    },
+
+    "14_strings_5": {
+      "release_rate": 15,
+      "envelope": "env_sustain",
+      "sound": "14_strings_5"
+    },
+
+    "15_strings_4": {
+      "release_rate": 15,
+      "envelope": "env_sustain",
+      "sound": "15_strings_4"
+
+    },
+
+    "19_brass": {
+      "release_rate": 53,
+      "envelope": "env_sustain",
+      "sound": "19_brass"
+    },
+
+    "50_brass": {
+      "release_rate": 53,
+      "envelope": "env_sustain",
+      "sound": "50_brass"
+    },
+    "bass_drum": {
+      "release_rate": 10,
+      "envelope": "env_short_decay",
+      "sound": "06_kick_drum_1"
+    },
+
+    "snare": {
+      "release_rate": 12,
+      "envelope": "env_medium_decay",
+      "sound": "goodSnare"
+    },
+
+    "closed_hi_hat": {
+      "release_rate": 5,
+      "envelope": "env_short_decay",
+      "sound": "11_splash_cymbal"
+    },
+
+    "open_hi_hat": {
+      "release_rate": 20,
+      "envelope": "env_medium_decay",
+      "sound": "11_splash_cymbal"
+    },
+
+    "tambourine": {
+      "release_rate": 18,
+      "envelope": "env_medium_decay",
+      "sound": "0A_tambourine"
+    }
+
+
+  },
+
+  "instrument_list": [
+    "49_vibraphone",
+    "1A_slap_bass",
+    "43_harmonica",
+    "sawtooth_synth_lead",
+    "14_strings_5",
+    "15_strings_4",
+    "19_brass",
+    "50_brass",
+"bass_drum",
+"snare",
+"closed_hi_hat",
+"open_hi_hat",
+"tambourine",
+    "51_vibraphone"
+
+  ]
+}

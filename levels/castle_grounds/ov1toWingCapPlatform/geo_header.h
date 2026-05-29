@@ -1,0 +1,14 @@
+extern const GeoLayout ov1toWingCapPlatform_geo[];
+extern u8 ov1toWingCapPlatform_bricks2_i8[];
+extern u8 ov1toWingCapPlatform_YOSHIS_ISLAND_64_2A577296_4_0_all_ia8[];
+extern Vtx ov1toWingCapPlatform_Cylinder_mesh_layer_1_vtx_cull[8];
+extern Vtx ov1toWingCapPlatform_Cylinder_mesh_layer_1_vtx_0[32];
+extern Gfx ov1toWingCapPlatform_Cylinder_mesh_layer_1_tri_0[];
+extern Vtx ov1toWingCapPlatform_Cylinder_mesh_layer_1_vtx_1[12];
+extern Gfx ov1toWingCapPlatform_Cylinder_mesh_layer_1_tri_1[];
+extern Gfx mat_ov1toWingCapPlatform_bricks_001[];
+extern Gfx mat_revert_ov1toWingCapPlatform_bricks_001[];
+extern Gfx mat_ov1toWingCapPlatform_Grass[];
+extern Gfx mat_revert_ov1toWingCapPlatform_Grass[];
+extern Gfx ov1toWingCapPlatform_Cylinder_mesh_layer_1[];
+extern Gfx ov1toWingCapPlatform_final_revert_mesh_layer_1[];
